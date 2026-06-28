@@ -1,0 +1,11 @@
+# Ignore all raw data files
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.json
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore environment files
+.env 
